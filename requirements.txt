@@ -1,0 +1,10 @@
+numpy
+xarray
+rioxarray
+pandas
+matplotlib
+scikit-learn
+torch
+obstore
+zarr
+cdsapi
