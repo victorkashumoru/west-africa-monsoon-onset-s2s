@@ -6,6 +6,5 @@ Diagnostic assessment of aerosol-aware sub-seasonal to seasonal (S2S) prediction
 
 ## Overview
 
-This repository contains the analysis pipeline for a diagnostic assessment of whether aerosol-aware S2S prediction improves skill for West African monsoon onset. Nine configurations are evaluated—spanning ConvLSTM, ridge regression, logistic classification, two spatial resolutions, two initiation dates, aerosol-only inputs, regional aggregation, and persistence—and all fail to beat climatology. The code reproduces the data processing, onset detection, model training, diagnostic matrix, and figures reported in the paper.
-
+This repository contains the analysis pipeline for a diagnostic assessment of whether aerosol-aware S2S prediction improves skill for West African monsoon onset. Nine configurations are evaluated, covering ConvLSTM, ridge regression, logistic classification, two spatial resolutions, two initiation dates, aerosol-only inputs, regional aggregation, and persistence. All fail to outperform climatology. The code reproduces the data processing, onset detection, model training, diagnostic matrix, and figures reported in the paper.
 ## Repository Structure
